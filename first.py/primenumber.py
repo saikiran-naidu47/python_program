@@ -10,4 +10,5 @@ if n > 1:
         print("Prime")
 else:
     print("Not Prime")
-    
+
+# Not PrimeNumber
